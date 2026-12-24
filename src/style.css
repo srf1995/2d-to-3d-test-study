@@ -1,0 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #182439;
+  color: #fff6e5;
+  height: calc(100vh + 14000px);
+  overscroll-behavior-y: none;
+}
+canvas,
+main {
+  width: 100%;
+  height: 100dvh;
+  display: block;
+}
+main {
+  position: fixed;
+  inset: 0;
+}
+html {
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar {
+  display: none;
+}
+header,
+footer,
+nav,
+h1,
+button {
+  display: flex;
+  align-items: center;
+}
+header,
+footer {
+  position: absolute;
+  width: 100%;
+  padding: 4vw;
+  gap: 2vw;
+}
+header {
+  top: 0;
+  align-items: flex-start;
+  justify-content: space-between;
+  pointer-events: none;
+  text-shadow: 0 2px 16px #4f243866;
+}
+nav,
+button {
+  pointer-events: auto;
+}
+nav {
+  gap: 12px;
+}
+h1 {
+  margin: 0 0 10px;
+  font:
+    normal clamp(32px, 4.6vw, 86px)/1 STXingkai,
+    KaiTi,
+    serif;
+  letter-spacing: 0.05em;
+}
+span {
+  font:
+    normal 0.29em/1.25 KaiTi,
+    serif;
+  border: 1px solid #ffdab3;
+  outline: 3px solid #ba3427;
+  border-radius: 2px;
+  background: #ba3427;
+  margin-left: 10px;
+  padding: 2px;
+  letter-spacing: 0;
+}
+small {
+  font: 11px Georgia;
+  letter-spacing: 0.36em;
+  margin-left: 5px;
+}
+footer {
+  bottom: 0;
+  justify-content: center;
+  gap: 10px;
+  font:
+    14px SimSun,
+    serif;
+  letter-spacing: 0.22em;
+  pointer-events: none;
+  background: linear-gradient(transparent, #081124c9);
+  padding-top: 7vw;
+  padding-bottom: 3vw;
+}
+button {
+  background: none;
+  border: 0;
+  color: inherit;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: 0.25s;
+}
+button:hover {
+  background: #ffffff26;
+}
+button svg {
+  width: 21px;
+  stroke-width: 1.6;
+}
+nav button {
+  border: 1px solid #fff8;
+  background: #15243822;
+}
+footer[hidden] {
+  display: none;
+}
+p {
+  position: absolute;
+  top: 45%;
+  left: 10%;
+}
+@media (max-width: 700px) {
+  footer {
+    padding-bottom: 24px;
+  }
+  small {
+    font-size: 8px;
+    letter-spacing: 0.19em;
+  }
+  header {
+    padding-top: 32px;
+  }
+
+  nav {
+    gap: 4px;
+  }
+}

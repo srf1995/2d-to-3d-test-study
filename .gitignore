@@ -1,0 +1,10 @@
+node_modules/
+dist/
+work/*
+!work/test.mjs
+.env*
+*.log
+*.pem
+*.key
+Thumbs.db
+.DS_Store
